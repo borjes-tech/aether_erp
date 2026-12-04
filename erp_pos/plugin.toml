@@ -41,7 +41,7 @@ description = "Reads sessions and sales."
 
 [app]
 roles = ["pos_reader", "pos_cashier", "pos_manager"]
-icon = "store"
+icon = "shopping-bag"
 route = "/erp/pos"
 description = "Counter sales and cashier sessions"
 standalone = true

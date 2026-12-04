@@ -1,4 +1,4 @@
-<page roles="pos_reader,pos_cashier,pos_manager" route="/erp/pos" title="Point of sale" icon="store" sort="40">
+<page roles="pos_reader,pos_cashier,pos_manager" route="/erp/pos" title="Point of sale" icon="shopping-bag" sort="40">
   <header title="Point of sale" subtitle="Cashier sessions, carts and payments."/>
   <view type="dashboard" source="pos_dashboard">
     <stat label="Open sessions" field="open_sessions"/>
