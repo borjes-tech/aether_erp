@@ -11,7 +11,7 @@ manufacturing order). Recording the readings and completing the inspection accep
 plugins ask `inspection_status` before they release stock. Written in Rust.
 See docs/design.md in this plugin (erp_quality/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "company"]
 capabilities = ["db::query", "db::mutate", "plugins::call"]
 access_models = [

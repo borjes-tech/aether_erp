@@ -11,7 +11,7 @@ the same step, so a sale that cannot be supplied is not recorded. Closing the se
 the sales say it should hold. Each paid sale emits pos_sale_paid for the ledger. Written in Rust.
 See docs/design.md in this plugin (erp_pos/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "erp_pricing", "erp_inventory", "company", "party"]
 capabilities = ["db::query", "db::mutate", "db::transaction", "events::emit", "plugins::call"]
 access_models = [

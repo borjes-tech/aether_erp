@@ -10,7 +10,7 @@ move. FIFO, moving average (pooled layer) and standard cost are computed in pure
 on layers and allocations. Stock history is append-only: no repost and no mutable on-hand rows. Written in Rust.
 See docs/design.md in this plugin (erp_inventory/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "company", "uom", "currency"]
 capabilities = ["db::query", "db::mutate", "db::transaction", "events::emit", "plugins::call", "media::read", "cache::get", "cache::set"]
 access_models = [

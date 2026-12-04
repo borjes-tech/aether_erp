@@ -10,7 +10,7 @@ Per-company rows hold the valuation method; standard cost is an append-only date
 Warehouses and the stock ledger live in the inventory plugin. Written in Rust.
 See docs/design.md in this plugin (erp_item/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["company", "uom", "party"]
 capabilities = ["db::query", "db::mutate", "import::run", "export::run", "storage::read", "storage::delete", "media::store"]
 access_models = [

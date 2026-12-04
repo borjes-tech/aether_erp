@@ -11,7 +11,7 @@ The stock ledger and its valuation stay in erp_inventory; this plugin says *wher
 what to pick. Written in Rust.
 See docs/design.md in this plugin (erp_warehouse/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "erp_inventory", "company"]
 optional_dependencies = ["erp_selling"]
 capabilities = ["db::query", "db::mutate", "plugins::call"]

@@ -10,7 +10,7 @@ digest job per active subscriber; the job runs as that person, so the figures fo
 rules, and sends one notification. A person without access to a part of the ERP simply gets no line for it.
 Written in Rust. See docs/design.md in this plugin (erp_alerts/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_inventory", "erp_manufacturing", "erp_procurement", "erp_quality", "erp_replenishment", "company"]
 capabilities = ["db::query", "db::mutate", "report::query", "notify::send", "scheduler::enqueue", "scheduler::run_as"]
 access_models = [

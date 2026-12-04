@@ -11,7 +11,7 @@ list) or a manufacturing order (make route, from the item's BOM). Open orders al
 incoming so nothing is ordered twice. Runs with the caller's roles on the other plugins. Written in Rust.
 See docs/design.md in this plugin (erp_replenishment/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "erp_inventory", "erp_procurement", "erp_manufacturing", "erp_selling", "company", "party"]
 capabilities = ["db::query", "db::mutate", "plugins::call"]
 access_models = [

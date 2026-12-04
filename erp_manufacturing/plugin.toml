@@ -10,7 +10,7 @@ BOM lines carry scrap percent and optional byproducts. No separate stock-entry d
 erp_inventory moves. Written in Rust.
 See docs/design.md in this plugin (erp_manufacturing/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "erp_inventory", "company", "uom", "currency"]
 capabilities = ["db::query", "db::mutate", "db::transaction", "events::emit", "plugins::call", "history::read"]
 access_models = [

@@ -11,7 +11,7 @@ release-to-pay — without mutable billed-qty flags or a repost path. Written in
 
 See docs/design.md in this plugin (erp_procurement/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "erp_inventory", "company", "party", "uom", "currency", "erp_pricing"]
 optional_dependencies = ["erp_quality"]
 capabilities = ["db::query", "db::mutate", "db::transaction", "events::emit", "plugins::call", "history::read", "report::export", "communication::send", "email::send"]

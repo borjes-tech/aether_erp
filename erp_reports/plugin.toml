@@ -11,7 +11,7 @@ other plugins' models, so the caller's record rules and hidden fields apply. A r
 Excel or PDF. The plugin owns no data. Written in Rust.
 See docs/design.md in this plugin (erp_reports/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["erp_item", "erp_inventory", "erp_procurement", "erp_manufacturing", "erp_selling", "company", "party"]
 capabilities = ["report::query", "report::export"]
 is_builtin = false
